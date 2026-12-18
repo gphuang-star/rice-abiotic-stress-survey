@@ -1,0 +1,7 @@
+sample_id,stress_type,batch_id,plot_id,treatment_name,is_ck,pot_id,timepoint,view_angle,replicate,analysis_engine,image_path,crop_x,crop_y,crop_width,crop_height,exclude_bottom_percent,measurement_json
+B01_T01_R_pre_front,cold,B01,T01,ExampleTreatment,0,B01_T01_R,pre,front,R,builtin,C:\data\pre\front\T01.jpg,0,0,1200,1600,0,
+B01_T01_R_pre_top,cold,B01,T01,ExampleTreatment,0,B01_T01_R,pre,top,R,builtin,C:\data\pre\top\T01.jpg,0,0,1200,1200,0,
+B01_T01_R_post_front,cold,B01,T01,ExampleTreatment,0,B01_T01_R,post,front,R,builtin,C:\data\post\front\T01.jpg,0,0,1200,1600,0,
+B01_T01_R_post_top,cold,B01,T01,ExampleTreatment,0,B01_T01_R,post,top,R,builtin,C:\data\post\top\T01.jpg,0,0,1200,1200,0,
+B01_T01_R_recovery_front,cold,B01,T01,ExampleTreatment,0,B01_T01_R,recovery,front,R,builtin,C:\data\recovery\front\T01.jpg,0,0,1200,1600,0,
+B01_T01_R_recovery_top,cold,B01,T01,ExampleTreatment,0,B01_T01_R,recovery,top,R,builtin,C:\data\recovery\top\T01.jpg,0,0,1200,1200,0,

@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Rice Abiotic Stress Survey"
+  short_description: "Rice stress survey, label OCR, and safe renaming"
+  default_prompt: "Use $rice-abiotic-stress-survey to organize or analyze rice abiotic-stress images with stress-specific standards and phase-aware label renaming."

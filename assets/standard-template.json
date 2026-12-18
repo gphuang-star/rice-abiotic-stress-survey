@@ -1,0 +1,23 @@
+﻿{
+  "schema_version": "2.0",
+  "standard_id": "rice_drought_seedling_v021",
+  "name": "水稻苗期抗旱性调查标准（v0.2.1 兼容）",
+  "stress_type": "drought",
+  "primary_metric": "senescent_ratio",
+  "primary_unit": "area_ratio",
+  "direction": "lower_is_better",
+  "auto_grade": true,
+  "grade_max": 9,
+  "threshold_status": "draft_requires_expert_confirmation",
+  "required_timepoints": ["pre", "post", "recovery"],
+  "required_observation_fields": [],
+  "optional_observation_fields": ["wilting_score", "rolling_score", "manual_grade", "expert_grade"],
+  "grade_note": "Use continuous metrics as the primary comparison. Grade labels are supporting output only.",
+  "grades": [
+    {"grade": 1, "label": "极抗", "value_min": 0.00, "value_max": 0.05, "value_max_inclusive": false, "description": "植株正常，下部略有枯叶"},
+    {"grade": 3, "label": "抗", "value_min": 0.05, "value_max": 0.25, "value_max_inclusive": false, "description": "叶片枯死少于1/4"},
+    {"grade": 5, "label": "中等抗", "value_min": 0.25, "value_max": 0.50, "value_max_inclusive": false, "description": "叶片枯死1/4至1/2"},
+    {"grade": 7, "label": "敏感", "value_min": 0.50, "value_max": 0.67, "value_max_inclusive": false, "description": "叶片枯死约2/3"},
+    {"grade": 9, "label": "极敏感", "value_min": 0.67, "value_max": 1.00, "value_max_inclusive": true, "description": "几乎所有叶片枯死"}
+  ]
+}

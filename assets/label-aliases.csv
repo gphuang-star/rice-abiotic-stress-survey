@@ -1,0 +1,4 @@
+﻿plot_id,treatment_name,aliases
+T01,示例处理一,T01|示例处理一
+T02,示例处理二,T02|示例处理二
+CK,同期对照,CK|同期对照|对照

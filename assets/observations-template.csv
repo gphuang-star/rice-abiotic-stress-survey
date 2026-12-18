@@ -1,0 +1,2 @@
+﻿sample_id,plant_count_total,plant_count_alive,survival_rate,wilting_score,rolling_score,leaf_tip_score,dead_leaf_ratio,new_leaf_score,stem_green_score,manual_grade,expert_grade,review_decision,notes
+S001,,,,,,,,,,,pending,

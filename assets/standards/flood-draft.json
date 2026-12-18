@@ -1,0 +1,24 @@
+﻿{
+  "schema_version": "2.0",
+  "standard_id": "rice_flood_seedling_draft",
+  "name": "水稻苗期抗涝性调查标准（待专家确认）",
+  "stress_type": "flood",
+  "primary_metric": "survival_rate",
+  "primary_metric_label": "排水恢复后群体存活率",
+  "primary_unit": "plant_count_ratio",
+  "direction": "higher_is_better",
+  "auto_grade": true,
+  "grade_max": 9,
+  "threshold_status": "draft_requires_expert_confirmation",
+  "required_timepoints": ["pre", "post", "recovery"],
+  "required_observation_fields": ["plant_count_total", "plant_count_alive"],
+  "optional_observation_fields": ["new_leaf_score", "stem_green_score", "manual_grade", "expert_grade"],
+  "grade_note": "Survival must be based on per-plant observation after drainage recovery. Image ratios are supporting evidence only.",
+  "grades": [
+    {"grade": 1, "label": "极抗", "value_min": 1.00, "value_max": 1.00, "value_max_inclusive": true, "description": "存活率100%"},
+    {"grade": 3, "label": "抗", "value_min": 0.95, "value_max": 1.00, "value_max_inclusive": false, "description": "存活率95%至99%"},
+    {"grade": 5, "label": "中等抗", "value_min": 0.75, "value_max": 0.95, "value_max_inclusive": false, "description": "存活率75%至94%"},
+    {"grade": 7, "label": "敏感", "value_min": 0.50, "value_max": 0.75, "value_max_inclusive": false, "description": "存活率50%至74%"},
+    {"grade": 9, "label": "极敏感", "value_min": 0.00, "value_max": 0.50, "value_max_inclusive": false, "description": "存活率低于50%"}
+  ]
+}

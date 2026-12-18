@@ -1,0 +1,2 @@
+﻿sample_id,stress_type,batch_id,plot_id,treatment_name,is_ck,pot_id,timepoint,view_angle,replicate,stress_intensity,stress_duration,recovery_days,analysis_engine,image_path,crop_x,crop_y,crop_width,crop_height,exclude_bottom_percent,measurement_json
+S001,drought,B01,P01,CK,1,B01_P01_R1,recovery,front,1,moderate,7d,5d,builtin,C:\data\images\S001.jpg,0,0,0,0,0.18,

@@ -1,0 +1,23 @@
+﻿{
+  "schema_version": "2.0",
+  "standard_id": "rice_drought_seedling_v021",
+  "name": "水稻苗期抗旱图像损伤代理分级（试行）",
+  "stress_type": "drought",
+  "primary_metric": "senescent_ratio",
+  "primary_unit": "area_ratio",
+  "direction": "lower_is_better",
+  "auto_grade": true,
+  "grade_max": 9,
+  "threshold_status": "draft_requires_expert_confirmation",
+  "required_timepoints": ["pre", "post", "recovery"],
+  "required_observation_fields": [],
+  "optional_observation_fields": ["wilting_score", "rolling_score", "manual_grade", "expert_grade"],
+  "grade_note": "Draft visible-damage proxy bands for reporting. Compare continuous measurements. Calibrate the bands against blinded expert observations before interpreting resistance.",
+  "grades": [
+    {"grade": 1, "label": "极轻", "value_min": 0.00, "value_max": 0.05, "value_max_inclusive": false, "description": "损伤代理比例低于5%"},
+    {"grade": 3, "label": "轻度", "value_min": 0.05, "value_max": 0.25, "value_max_inclusive": false, "description": "损伤代理比例5%至低于25%"},
+    {"grade": 5, "label": "中度", "value_min": 0.25, "value_max": 0.50, "value_max_inclusive": false, "description": "损伤代理比例25%至低于50%"},
+    {"grade": 7, "label": "重度", "value_min": 0.50, "value_max": 0.67, "value_max_inclusive": false, "description": "损伤代理比例50%至低于67%"},
+    {"grade": 9, "label": "极重", "value_min": 0.67, "value_max": 1.00, "value_max_inclusive": true, "description": "损伤代理比例67%至100%"}
+  ]
+}

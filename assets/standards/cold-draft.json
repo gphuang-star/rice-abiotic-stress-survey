@@ -1,0 +1,25 @@
+﻿{
+  "schema_version": "2.0",
+  "standard_id": "rice_cold_seedling_draft",
+  "name": "水稻苗期抗冷性调查标准（待专家确认）",
+  "stress_type": "cold",
+  "primary_metric": "senescent_ratio",
+  "primary_metric_label": "失绿、黄化与枯死综合可见损伤比例",
+  "primary_unit": "area_ratio",
+  "direction": "lower_is_better",
+  "auto_grade": false,
+  "grade_max": 9,
+  "threshold_status": "draft_requires_expert_confirmation",
+  "required_timepoints": ["pre", "post", "recovery"],
+  "required_observation_fields": [],
+  "optional_observation_fields": ["leaf_tip_score", "dead_leaf_ratio", "manual_grade", "expert_grade"],
+  "grade_note": "The current image analyzer provides a combined visible-damage proxy. Do not assign automatic cold grades until chlorosis, necrosis, and leaf-tip rules are calibrated. Supply manual_grade for graded output.",
+  "manual_grade_reference": [
+    {"grade": 1, "criterion": "全绿或接近全绿"},
+    {"grade": 3, "criterion": "黄化不超过约30%，无明显大面积干枯"},
+    {"grade": 5, "criterion": "干枯小于50%，同时明显黄化"},
+    {"grade": 7, "criterion": "干枯约50%至90%"},
+    {"grade": 9, "criterion": "干枯约90%以上"}
+  ],
+  "grades": []
+}

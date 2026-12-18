@@ -1,0 +1,4 @@
+﻿batch_id,phase_folder,phase
+B01,处理前,pre
+B01,处理后,post
+B01,缓苗后,recovery
